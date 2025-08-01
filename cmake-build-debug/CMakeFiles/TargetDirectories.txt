@@ -1,4 +1,0 @@
-/home/gr-arm-7xx2/gr3_arm_ros/catkin_ws/src/agv_path_planning/cmake-build-debug/CMakeFiles/agv_path_planning.dir
-/home/gr-arm-7xx2/gr3_arm_ros/catkin_ws/src/agv_path_planning/cmake-build-debug/CMakeFiles/main_test.dir
-/home/gr-arm-7xx2/gr3_arm_ros/catkin_ws/src/agv_path_planning/cmake-build-debug/CMakeFiles/edit_cache.dir
-/home/gr-arm-7xx2/gr3_arm_ros/catkin_ws/src/agv_path_planning/cmake-build-debug/CMakeFiles/rebuild_cache.dir
