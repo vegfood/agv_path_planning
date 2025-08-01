@@ -1,0 +1,4 @@
+/home/gr-arm-7xx2/Downloads/clion-2024.1.1/bin/cmake/linux/x64/bin/cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_MAKE_PROGRAM=/home/gr-arm-7xx2/Downloads/clion-2024.1.1/bin/ninja/linux/x64/ninja -G Ninja -S /home/gr-arm-7xx2/gr3_arm_ros/catkin_ws/src/agv_path_planning -B /home/gr-arm-7xx2/gr3_arm_ros/catkin_ws/src/agv_path_planning/cmake-build-debug
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/gr-arm-7xx2/gr3_arm_ros/catkin_ws/src/agv_path_planning/cmake-build-debug
